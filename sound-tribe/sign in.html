@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In - Soundtribe</title>
+  <link rel="stylesheet" href="sign in.css" />
+</head>
+<body>
+
+  <div class="signin-container">
+    <div class="form-box">
+      <h1>🎧 Welcome Back</h1>
+      <p>Sign in to continue your music journey</p>
+
+      <form onsubmit="return signIn(event)">
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="btn">Sign In</button>
+      </form>
+
+      <div class="extra-links">
+        <a href="#">Forgot password?</a>
+        <p>Don’t have an account? <a href="sign up.html">Sign Up</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="sign in.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soundtribe</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Soundtribe</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Browse</a></li>
+        <li><a href="#">Library</a></li>
+        <li><a href="sign in.html">Sign In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1><span>Discover</span> Your Next Favorite <br> Track</h1>
+      <p>Stream previews and download your favorite songs instantly.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn primary">Get Started</a>
+        <a href="#" class="btn secondary">Browse Music</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+<section class="features">
+  <div class="feature" onclick="loadLibrary()">
+    <img src="images/golden-cover.jpg" alt="Feature 1">
+    <h3>Vast Library</h3>
+    <p>Access millions of tracks from various genres and artists.</p>
+  </div>
+  <div class="feature" onclick="toggleQuality()">
+    <img src="images/hiphop-cover.jpg" alt="Feature 2">
+    <h3>High Quality</h3>
+    <p>Enjoy music in high-fidelity audio formats.</p>
+  </div>
+  <div class="feature" onclick="downloadTrack()">
+    <img src="images/night-drive-cover.jpg" alt="Feature 3">
+    <h3>Offline Access</h3>
+    <p>Download your favorite tracks and listen offline.</p>
+  </div>
+</section>
+
+ <!-- Social Media Links -->
+ <div class="socials">
+  <a href="https://github.com/yourusername" target="_blank">
+    <i class="fab fa-github"></i>
+  </a>
+  <a href="https://facebook.com/in/stepa racoze" target="_blank">
+    <i class="fab fa-facebook"></i>
+  </a>
+  <a href="https://tiktok.com/yourusername" target="_blank">
+    <i class="fab fa-tiktok"></i>
+  </a>
+  <a href="https://instagram.com/nvm.elvis" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+</div>
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Soundtribe. All rights reserved.</p>
+
+  </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
